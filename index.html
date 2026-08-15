@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anmol Kumar — Full-Stack Developer & SDE</title>
+    <meta name="description" content="Portfolio of Anmol Kumar - Full Stack MERN Developer, B.Tech IT at JSSATE Noida, Java & Python DSA Specialist.">
+    
+    <!-- Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Three.js 3D WebGL Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Subtle 3D Background Tech Canvas -->
+    <canvas id="bg3DCanvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="brand-logo">
+                <span class="logo-name">Anmol<span class="accent-dot">.</span>Kumar</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#terminal" class="nav-link">Terminal</a>
+                <a href="#contact" class="nav-link nav-btn">Contact Me</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section: Split 2-Column with 3D Interactive Photo -->
+        <section class="hero-section" id="hero">
+            <div class="hero-container">
+                <!-- Left: Introduction & Headline -->
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Anmol Kumar</span>
+                    </h1>
+
+                    <div class="typewriter-container">
+                        <span class="typewriter-text" id="typewriter"></span>
+                        <span class="cursor-blink">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        Full-Stack MERN Developer and final-year undergraduate pursuing <strong>Bachelor of Technology in Information Technology</strong> at <strong>JSS Academy of Technical Education (JSSATE), Noida</strong>. Experienced in building scalable web applications, robust RESTful APIs, and solving algorithmic problems in <strong>Java and Python</strong>.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-folder-open"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fa-regular fa-envelope"></i> Get In Touch
+                        </a>
+                        <div class="social-links">
+                            <a href="https://github.com/Anmolshukla7" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/anmolkumar1006/" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://leetcode.com/u/Anmolkumarshukla07/" target="_blank" rel="noopener noreferrer" class="social-btn" title="LeetCode">
+                                <i class="fa-solid fa-code"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Larger Circular Photo with Smooth 3D Entrance & No Rings -->
+                <div class="hero-photo-wrapper">
+                    <div class="photo-card photo-fly-in" id="heroPhotoCard">
+                        <div class="photo-frame">
+                            <img src="profile.jpg" alt="Anmol Kumar" class="profile-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="section" id="about">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Background & Core Focus</h2>
+                <p class="section-subtitle">Here is a quick overview of who I am and what I do.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="card about-card">
+                    <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Full-Stack Development</h3>
+                    <p>
+                        Proficient in modern full-stack development using <strong>React.js, Node.js, Express, and MongoDB</strong>. I specialize in building responsive user interfaces, secure JWT auth workflows, state management with Redux Toolkit, and third-party payment integrations.
+                    </p>
+                </div>
+
+                <div class="card about-card">
+                    <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Data Structures & Algorithms</h3>
+                    <p>
+                        Active competitive programmer on LeetCode with strong algorithmic foundations in <strong>Java and Python</strong>. Solid understanding of arrays, trees, graphs, dynamic programming, and writing clean, space-time optimized code.
+                    </p>
+                </div>
+
+                <div class="card about-card">
+                    <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Academic Foundation</h3>
+                    <p>
+                        Pursuing Bachelor of Technology in Information Technology at <strong>JSS Academy of Technical Education, Noida</strong> (2023–2027). Coursework includes DBMS, OS, Computer Networks, and Object-Oriented Programming.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Matrix Section -->
+        <section class="section" id="skills">
+            <div class="section-header">
+                <span class="section-tag">Technical Skills</span>
+                <h2 class="section-title">Tools & Technologies</h2>
+                <p class="section-subtitle">Languages, libraries, and frameworks I use on a daily basis.</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Languages & DSA -->
+                <div class="card skill-group">
+                    <div class="group-header">
+                        <i class="fa-solid fa-terminal text-amber"></i>
+                        <h3>Languages & Core</h3>
+                    </div>
+                    <div class="tags-container">
+                        <span class="tag"><i class="fa-brands fa-java text-amber"></i> Java (DSA)</span>
+                        <span class="tag"><i class="fa-brands fa-python text-sky"></i> Python</span>
+                        <span class="tag"><i class="fa-brands fa-js text-amber"></i> JavaScript (ES6+)</span>
+                        <span class="tag">Data Structures & Algorithms</span>
+                        <span class="tag">Object-Oriented Programming</span>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="card skill-group">
+                    <div class="group-header">
+                        <i class="fa-brands fa-react text-sky"></i>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="tags-container">
+                        <span class="tag"><i class="fa-brands fa-react text-sky"></i> React.js</span>
+                        <span class="tag"><i class="fa-solid fa-bolt text-purple"></i> Redux Toolkit</span>
+                        <span class="tag"><i class="fa-brands fa-css3-alt text-sky"></i> Tailwind CSS</span>
+                        <span class="tag"><i class="fa-brands fa-html5 text-amber"></i> HTML5</span>
+                        <span class="tag"><i class="fa-brands fa-css3 text-sky"></i> CSS3 / Flexbox / Grid</span>
+                    </div>
+                </div>
+
+                <!-- Backend & Database -->
+                <div class="card skill-group">
+                    <div class="group-header">
+                        <i class="fa-brands fa-node-js text-emerald"></i>
+                        <h3>Backend & Database</h3>
+                    </div>
+                    <div class="tags-container">
+                        <span class="tag"><i class="fa-brands fa-node text-emerald"></i> Node.js</span>
+                        <span class="tag">Express.js</span>
+                        <span class="tag"><i class="fa-solid fa-database text-emerald"></i> MongoDB / Mongoose</span>
+                        <span class="tag">RESTful API Design</span>
+                        <span class="tag"><i class="fa-solid fa-lock text-purple"></i> JWT Authentication</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="card skill-group">
+                    <div class="group-header">
+                        <i class="fa-solid fa-toolbox text-purple"></i>
+                        <h3>Tools & Services</h3>
+                    </div>
+                    <div class="tags-container">
+                        <span class="tag"><i class="fa-brands fa-git-alt text-amber"></i> Git & GitHub</span>
+                        <span class="tag"><i class="fa-solid fa-credit-card text-sky"></i> Razorpay API</span>
+                        <span class="tag"><i class="fa-solid fa-cloud-arrow-up text-sky"></i> Cloudinary</span>
+                        <span class="tag">Render / Vercel</span>
+                        <span class="tag">Postman</span>
+                        <span class="tag">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="section" id="projects">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Real-world applications built with modern web technologies and computer vision.</p>
+            </div>
+
+            <div class="projects-list">
+                <!-- Project 1: BAZZAR -->
+                <div class="card project-card">
+                    <div class="project-info">
+                        <div class="project-badge">Full-Stack MERN</div>
+                        <h3 class="project-title">BAZZAR — E-Commerce Platform</h3>
+                        <p class="project-desc">
+                            A production-ready e-commerce platform supporting end-to-end shopping journeys. Engineered secure JWT authentication, 15+ RESTful API endpoints with MongoDB schemas, shopping cart state management via Redux Toolkit, Razorpay checkout verification, and Cloudinary CDN for product media.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                            <span>Redux Toolkit</span>
+                            <span>Razorpay</span>
+                            <span>Cloudinary</span>
+                            <span>Render</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://github.com/Anmolshukla7" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                <i class="fa-brands fa-github"></i> View GitHub Repository
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-preview">
+                        <div class="preview-box">
+                            <div class="preview-header">
+                                <span class="dot-sm dot-red"></span>
+                                <span class="dot-sm dot-yellow"></span>
+                                <span class="dot-sm dot-green"></span>
+                                <span class="preview-title">bazzar-store.onrender.com</span>
+                            </div>
+                            <div class="preview-body">
+                                <i class="fa-solid fa-cart-shopping preview-icon"></i>
+                                <span class="preview-status">RESTful MERN Architecture • 200 OK</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Quantum Sentinel AI -->
+                <div class="card project-card">
+                    <div class="project-info">
+                        <div class="project-badge">Computer Vision & AI</div>
+                        <h3 class="project-title">Quantum Sentinel AI — Biometric Face Recognition System</h3>
+                        <p class="project-desc">
+                            Real-time biometric computer vision system built with Python and OpenCV. Features continuous 30 FPS autonomous face detection, landmark geometry tracking, illumination-invariant histogram normalization, admin master passcode gate, SQLite audit logging, and hardware-level intruder alarm sirens via Web Audio API.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>Streamlit Cloud</span>
+                            <span>SQLite</span>
+                            <span>Web Audio API</span>
+                            <span>WebRTC</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://face-detection-system-with-alarm-7jbvkbsa7jozulavwkvdbx.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Live App
+                            </a>
+                            <a href="https://github.com/Anmolshukla7/Face-detection-system-with-alarm" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                <i class="fa-brands fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-preview">
+                        <div class="preview-box">
+                            <div class="preview-header">
+                                <span class="dot-sm dot-red"></span>
+                                <span class="dot-sm dot-yellow"></span>
+                                <span class="dot-sm dot-green"></span>
+                                <span class="preview-title">Streamlit Cloud Live App</span>
+                            </div>
+                            <div class="preview-body">
+                                <i class="fa-solid fa-shield-halved preview-icon text-emerald"></i>
+                                <span class="preview-status text-emerald">30 FPS Live Stream • Biometric Auth</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education History Section -->
+        <section class="section" id="education">
+            <div class="section-header">
+                <span class="section-tag">Education</span>
+                <h2 class="section-title">Academic Background</h2>
+                <p class="section-subtitle">My educational history and qualifications.</p>
+            </div>
+
+            <div class="timeline">
+                <!-- B.Tech -->
+                <div class="card timeline-card">
+                    <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="timeline-body">
+                        <div class="timeline-meta">
+                            <span class="timeline-year">2023 — 2027</span>
+                        </div>
+                        <h3 class="institution-name">JSS Academy of Technical Education (JSSATE)</h3>
+                        <h4 class="degree-title">Bachelor of Technology in Information Technology</h4>
+                        <p class="institution-location"><i class="fa-solid fa-location-dot"></i> Noida, Uttar Pradesh</p>
+                        <p class="timeline-notes">
+                            Core coursework includes Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Computer Networks.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Class 12 -->
+                <div class="card timeline-card">
+                    <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                    <div class="timeline-body">
+                        <div class="timeline-meta">
+                            <span class="timeline-year">Senior Secondary</span>
+                        </div>
+                        <h3 class="institution-name">Patna Convent School</h3>
+                        <h4 class="degree-title">Class XII (Science Stream — PCM)</h4>
+                    </div>
+                </div>
+
+                <!-- Class 10 -->
+                <div class="card timeline-card">
+                    <div class="timeline-dot"><i class="fa-solid fa-award"></i></div>
+                    <div class="timeline-body">
+                        <div class="timeline-meta">
+                            <span class="timeline-year">Secondary School</span>
+                        </div>
+                        <h3 class="institution-name">BD Public School</h3>
+                        <h4 class="degree-title">Class X</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Terminal Section -->
+        <section class="section" id="terminal">
+            <div class="section-header">
+                <span class="section-tag">Interactive CLI</span>
+                <h2 class="section-title">Developer Terminal</h2>
+                <p class="section-subtitle">Prefer the command line? Query my profile directly using the terminal below.</p>
+            </div>
+
+            <div class="terminal-container">
+                <div class="terminal-topbar">
+                    <div class="terminal-buttons">
+                        <span class="term-dot term-red"></span>
+                        <span class="term-dot term-yellow"></span>
+                        <span class="term-dot term-green"></span>
+                    </div>
+                    <span class="term-label">anmol@jssate-it: ~ (bash)</span>
+                </div>
+
+                <div class="terminal-body" id="terminalBody">
+                    <div class="term-line">Welcome to Anmol's Portfolio Terminal v1.0.0.</div>
+                    <div class="term-line">Type <span class="term-cmd">'help'</span> or click the shortcuts below to explore.</div>
+                    <div class="term-line">&nbsp;</div>
+                </div>
+
+                <div class="terminal-shortcuts">
+                    <button type="button" class="term-chip" onclick="executeTermCmd('about')">about</button>
+                    <button type="button" class="term-chip" onclick="executeTermCmd('skills')">skills</button>
+                    <button type="button" class="term-chip" onclick="executeTermCmd('projects')">projects</button>
+                    <button type="button" class="term-chip" onclick="executeTermCmd('education')">education</button>
+                    <button type="button" class="term-chip" onclick="executeTermCmd('contact')">contact</button>
+                    <button type="button" class="term-chip" onclick="executeTermCmd('clear')">clear</button>
+                </div>
+
+                <div class="terminal-input-bar">
+                    <span class="term-prompt">anmol@dev:~$</span>
+                    <input type="text" id="termInput" autocomplete="off" spellcheck="false" placeholder="Type a command (e.g. 'skills', 'projects')...">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have a question or looking to hire? Feel free to reach out directly.</p>
+            </div>
+
+            <div class="contact-layout">
+                <!-- Contact Info Cards -->
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>
+                        I am currently open to Software Development Engineer (SDE) and Full-Stack Web Development internships and full-time opportunities. You can message me here or reach out via email or phone.
+                    </p>
+
+                    <div class="contact-channels">
+                        <a href="mailto:anmolkumarshukla07@gmail.com" class="channel-card">
+                            <div class="channel-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <div>
+                                <span class="channel-title">Email</span>
+                                <span class="channel-value">anmolkumarshukla07@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <a href="tel:+917903634292" class="channel-card">
+                            <div class="channel-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span class="channel-title">Phone / WhatsApp</span>
+                                <span class="channel-value">+91 7903634292</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/anmolkumar1006/" target="_blank" rel="noopener noreferrer" class="channel-card">
+                            <div class="channel-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div>
+                                <span class="channel-title">LinkedIn</span>
+                                <span class="channel-value">linkedin.com/in/anmolkumar1006</span>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/Anmolshukla7" target="_blank" rel="noopener noreferrer" class="channel-card">
+                            <div class="channel-icon"><i class="fa-brands fa-github"></i></div>
+                            <div>
+                                <span class="channel-title">GitHub</span>
+                                <span class="channel-value">github.com/Anmolshukla7</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Live Message Form -->
+                <div class="card contact-form-card">
+                    <form id="contactForm" onsubmit="handleContactSubmission(event)">
+                        <div class="input-group">
+                            <label for="userName">Your Name</label>
+                            <input type="text" id="userName" name="name" required placeholder="e.g. Jane Doe / Recruiter">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="userEmail">Your Email</label>
+                            <input type="email" id="userEmail" name="email" required placeholder="name@company.com">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="userMessage">Message</label>
+                            <textarea id="userMessage" name="message" rows="4" required placeholder="Hi Anmol, I would like to discuss an opportunity with you..."></textarea>
+                        </div>
+
+                        <button type="submit" id="sendBtn" class="btn btn-primary btn-block">
+                            <i class="fa-regular fa-paper-plane"></i> Send Message
+                        </button>
+
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 Anmol Kumar. Built with clean HTML, CSS & JavaScript.</p>
+            <p class="footer-location"><i class="fa-solid fa-location-dot"></i> Noida, India</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Application Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
